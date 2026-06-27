@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Chat App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Popup Window -->
+    <div id="name-modal" class="modal-overlay">
+        <div class="modal-box">
+            <h3>Enter Your Name</h3>
+            <input type="text"
+                   id="username-input"
+                   placeholder="Your name..."
+                   autocomplete="off">
+
+            <button id="join-btn">Join Chat</button>
+        </div>
+    </div>
+
+    <div class="chat-container">
+
+        <div class="chat-header">
+            <h2>🏠 Simple Chat Room</h2>
+        </div>
+
+        <div id="chat-box" class="chat-box">
+        </div>
+
+        <div class="chat-input-area">
+            <input type="text"
+                   id="message-input"
+                   placeholder="Type your message here..."
+                   autocomplete="off">
+
+            <button id="send-btn">Send</button>
+        </div>
+
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
